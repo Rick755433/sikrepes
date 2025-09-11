@@ -177,7 +177,7 @@ if (!isset($_SESSION['username']) || $_SESSION['role'] != 'admin') {
         <div class="module-card h-100">
           <div class="card-body text-center">
             <i class="fa-solid fa-users fa-2x mb-2" style="color: var(--success);"></i>
-            <h5 class="card-title section-title">Data Pelanggan</h5>
+            <h5 class="card-title section-title">Aktivitas</h5>
             <p class="text-muted">Kelola data pelanggan dan histori.</p>
             <a href="useraktivitas.php" class="btn btn-light mt-2">Masuk</a>
           </div>
@@ -187,8 +187,8 @@ if (!isset($_SESSION['username']) || $_SESSION['role'] != 'admin') {
         <div class="module-card h-100">
           <div class="card-body text-center">
             <i class="fa-solid fa-clock fa-2x mb-2" style="color: var(--warning);"></i>
-            <h5 class="card-title section-title">Jadwal Sewa</h5>
-            <p class="text-muted">Lihat dan atur jadwal penyewaan.</p>
+            <h5 class="card-title section-title">Data Pemesanan</h5>
+            <p class="text-muted">Nama dan Kontak</p>
             <a href="jadwal.php" class="btn btn-light mt-2">Masuk</a>
           </div>
         </div>
